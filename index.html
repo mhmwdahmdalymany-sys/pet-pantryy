@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'">
+<title>Pet Pantry | بت بانتري</title>
+<meta name="theme-color" content="#016875">
+<meta name="description" content="Pet Pantry – مستلزمات القطط في الإسكندرية. Cat supplies in Alexandria, Egypt.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a href="#home" class="brand" aria-label="Pet Pantry"><img class="logo" src="images/logo-header.jpg" alt="Pet Pantry" width="124" height="144"></a>
+    <nav id="nav" class="nav">
+      <a href="#shop" data-i18n="nav_shop"></a><a href="#about" data-i18n="nav_about"></a><a href="#delivery" data-i18n="nav_delivery"></a><a href="#contact" data-i18n="nav_contact"></a>
+    </nav>
+    <div class="tools">
+      <button id="langBtn" class="pill" type="button" aria-label="Language">EN</button>
+      <button id="cartBtn" class="pill cartbtn" type="button"><span data-i18n="cart"></span><b id="cartCount">0</b></button>
+      <button id="menuBtn" class="pill menubtn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="wrap herogrid">
+    <img class="herologo" src="images/logo-hero.jpg" alt="Pet Pantry – Cats &amp; Dogs" width="560" height="650" fetchpriority="high">
+    <div class="herotxt">
+    <h1 data-i18n="slogan"></h1>
+    <p data-i18n="hero_sub"></p>
+    <a class="btn" href="#shop" data-i18n="shop_now"></a>
+    <p class="chip-note" data-i18n="alex_only"></p>
+    </div>
+  </div>
+</section>
+
+<section id="shop" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="nav_shop"></h2>
+    <input id="search" class="search" type="search" data-i18n-ph="search_ph" autocomplete="off">
+    <div id="cats" class="cats" role="tablist"></div>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden data-i18n="no_results"></p>
+  </div>
+</section>
+
+<section id="about" class="sec alt"><div class="wrap narrow">
+  <h2 data-i18n="nav_about"></h2><p data-i18n="about_txt"></p>
+</div></section>
+
+<section id="delivery" class="sec"><div class="wrap narrow">
+  <h2 data-i18n="nav_delivery"></h2>
+  <ul class="list"><li data-i18n="del1"></li><li data-i18n="del2"></li><li data-i18n="del3"></li><li data-i18n="del4"></li></ul>
+</div></section>
+
+<section id="contact" class="sec alt"><div class="wrap narrow">
+  <h2 data-i18n="nav_contact"></h2><p data-i18n="contact_txt"></p>
+  <p><a id="contactWa" class="btn" target="_blank" rel="noopener" data-i18n="chat_wa"></a></p>
+  <p id="contactInfo" class="info"></p>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div id="socials" class="socials"></div>
+  <p class="slogan" data-i18n="slogan"></p>
+  <p class="small">© <span id="yr"></span> Pet Pantry</p>
+</div></footer>
+
+<div id="overlay" class="overlay" hidden></div>
+<aside id="drawer" class="drawer" aria-hidden="true" aria-label="Cart">
+  <div class="dhead"><h3 data-i18n="your_cart"></h3><button id="closeCart" class="pill" type="button" aria-label="Close">✕</button></div>
+  <div id="cartItems" class="citems"></div>
+  <div id="cartFoot" class="cfoot">
+    <div class="total"><span data-i18n="total"></span><b id="totalVal"></b></div>
+    <p class="small" data-i18n="fee_note"></p>
+    <div class="form">
+      <label><span data-i18n="f_name"></span><input id="fName" autocomplete="name"></label>
+      <label><span data-i18n="f_phone"></span><input id="fPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX"></label>
+      <label><span data-i18n="f_addr"></span><textarea id="fAddr" rows="2" autocomplete="street-address"></textarea></label>
+      <label><span data-i18n="f_notes"></span><input id="fNotes"></label>
+      <p id="formErr" class="err" role="alert"></p>
+    </div>
+    <button id="checkout" class="btn wa" type="button" data-i18n="checkout"></button>
+    <button id="clearCart" class="link" type="button" data-i18n="clear"></button>
+  </div>
+</aside>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

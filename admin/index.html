@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#016875">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://api.github.com; base-uri 'self'; form-action 'self'">
+<title>Pet Pantry – لوحة التحكم</title>
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<section id="login" class="box narrow">
+  <img src="../images/logo-header.jpg" alt="Pet Pantry" width="124" height="144" class="lg">
+  <h1>تسجيل دخول الأدمن</h1>
+  <form id="loginForm">
+    <label>المستودع على GitHub <small>(اسم-المستخدم/اسم-المستودع)</small><input id="repo" dir="ltr" placeholder="username/pet-pantry" required autocomplete="off"></label>
+    <label>GitHub Token<input id="token" type="password" dir="ltr" required autocomplete="off" placeholder="github_pat_..."></label>
+    <label class="chk"><input id="remember" type="checkbox" checked> تذكرني على هذا الجهاز</label>
+    <p id="loginErr" class="err" role="alert"></p>
+    <button class="btn" id="loginBtn">دخول</button>
+    <p class="muted small">طريقة عمل الـ Token موجودة في ملف README-AR.txt</p>
+  </form>
+</section>
+
+<div id="app" hidden>
+  <header class="bar"><b>Pet Pantry – لوحة التحكم</b><span id="who" class="who"></span>
+    <a class="link" href="../index.html" target="_blank" rel="noopener">عرض المتجر</a>
+    <button id="exportBtn" class="btn ghost sm" type="button">نسخة احتياطية</button>
+    <button id="logout" class="btn ghost sm" type="button">خروج</button></header>
+  <main class="wrap">
+    <p class="note">أي تغيير بتحفظه بيتم نشره على المتجر تلقائياً خلال دقيقة تقريباً (بعد ما GitHub Pages يحدّث الموقع).</p>
+    <div class="stats"><div><b id="sTotal">0</b><span>منتج</span></div><div><b id="sOut">0</b><span>نفد من المخزون</span></div><div><b id="sLow">0</b><span>مخزون منخفض (٣ أو أقل)</span></div></div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="ابحث باسم المنتج...">
+      <select id="fcat"></select>
+      <select id="fstock"><option value="">كل المخزون</option><option value="out">نفد</option><option value="low">منخفض</option><option value="ok">متوفر</option></select>
+      <button id="addBtn" class="btn" type="button">+ إضافة منتج</button>
+    </div>
+    <p id="count" class="muted"></p>
+    <div id="list" class="list"></div>
+  </main>
+</div>
+
+<dialog id="dlg">
+  <form id="pform" novalidate>
+    <h2 id="dtitle">منتج</h2>
+    <label>الاسم بالعربي<input id="name_ar" dir="rtl" maxlength="200" required></label>
+    <label>الاسم بالإنجليزي<input id="name_en" dir="ltr" maxlength="200" required></label>
+    <label>الوصف بالعربي<textarea id="desc_ar" dir="rtl" rows="2" maxlength="1000"></textarea></label>
+    <label>الوصف بالإنجليزي<textarea id="desc_en" dir="ltr" rows="2" maxlength="1000"></textarea></label>
+    <label>القسم<select id="category" required></select></label>
+    <div class="two">
+      <label>السعر (ج.م) <small>0 = "السعر عند الطلب"</small><input id="price" type="number" min="0" step="0.01" inputmode="decimal" required></label>
+      <label>سعر الخصم (ج.م) <small>اختياري</small><input id="sale_price" type="number" min="0" step="0.01" inputmode="decimal"></label>
+    </div>
+    <div class="two"><label>الكمية في المخزون<input id="stock" type="number" min="0" step="1" value="0" required></label><label class="chk"><input id="available" type="checkbox" checked> ظاهر في المتجر</label></div>
+    <label>الصورة <small>JPG / PNG / WEBP — بتتصغّر تلقائياً</small><input id="file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+    <div class="prev"><img id="prev" alt="" hidden width="90" height="90"><label id="rmWrap" class="chk" hidden><input id="rmImg" type="checkbox"> حذف الصورة الحالية</label></div>
+    <p id="ferr" class="err" role="alert"></p>
+    <div class="row"><button type="button" id="cancel" class="btn ghost">إلغاء</button><button id="saveBtn" class="btn">حفظ</button></div>
+  </form>
+</dialog>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="../js/products.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
