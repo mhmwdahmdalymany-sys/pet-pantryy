@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين كيتن 400 جرام",
+      "name_en": "ROYAL CANIN 400g KITTEN",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 500,
+      "sale_price": 475,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "f059cec0-aed9-43d5-9a37-98bba1f35ede",
+      "created_at": "2026-12-08T21:07:46.959Z"
+    },
+    {
       "name_ar": "رويال  كانين 400جرام s/o",
       "name_en": "ROYAL CANIN 400g URINARY S/O",
       "desc_ar": "",
