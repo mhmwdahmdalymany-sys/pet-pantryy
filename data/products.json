@@ -1,1 +1,18 @@
-{"products":[]}
+{
+  "products": [
+    {
+      "name_ar": "كيبي",
+      "name_en": "kippy",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 110,
+      "sale_price": null,
+      "stock": 10,
+      "available": true,
+      "image": "images/products/c25c31eb-6831-4006-8329-75e8bd03919f.jpg",
+      "id": "e99e0939-22f4-4dda-afcc-f5a50857fc94",
+      "created_at": "2026-12-08T18:03:55.168Z"
+    }
+  ]
+}
