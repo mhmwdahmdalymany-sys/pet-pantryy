@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال  كانين 400جرام s/o",
+      "name_en": "ROYAL CANIN 400g URINARY S/O",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 590,
+      "sale_price": 570,
+      "stock": 0,
+      "available": true,
+      "image": "images/products/fa437f6d-9452-46dc-bfb0-cd8d1ca5cf67.jpg",
+      "id": "80643d85-ac8f-4df5-ab7a-c3fe9217d33c",
+      "created_at": "2026-12-08T20:54:51.689Z"
+    },
+    {
       "name_ar": "بيوي مغلف 1ك",
       "name_en": "bewi cat 1k",
       "desc_ar": "",
