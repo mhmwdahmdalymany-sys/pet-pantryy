@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال بت 400 جرام",
+      "name_en": "ROYAL PET",
+      "desc_ar": "رويال بت 400 جرام باتيه بطعم البيف",
+      "desc_en": "",
+      "category": "wet",
+      "price": 110,
+      "sale_price": 98,
+      "stock": 0,
+      "available": true,
+      "image": "images/products/77af157f-654f-4fa1-9a84-b4e55cfa222a.jpg",
+      "id": "e5fb5015-f38e-42a0-80db-fc7cacc5e923",
+      "created_at": "2026-12-08T21:14:08.886Z"
+    },
+    {
       "name_ar": "رويال كانين كيتن 400 جرام",
       "name_en": "ROYAL CANIN 400g KITTEN",
       "desc_ar": "",
