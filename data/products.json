@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيوي مغلف 1ك",
+      "name_en": "bewi cat 1k",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 340,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "images/products/a5d76880-8c2d-4aa5-ac18-2c36313e6662.jpg",
+      "id": "7c29b6a4-7a2c-4912-a219-65231aec2b56",
+      "created_at": "2026-12-08T20:14:30.292Z"
+    },
+    {
       "name_ar": "كيبي",
       "name_en": "kippy",
       "desc_ar": "",
