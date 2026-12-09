@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيست يت كانز لامب 400جرام",
+      "name_en": "BEST PET CAN LAMB ADULT 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 85,
+      "sale_price": null,
+      "stock": 6,
+      "available": true,
+      "image": "images/products/3c20370a-d7c5-4e08-a081-7e74a15cb304.jpg",
+      "id": "438f7777-7551-446d-96d7-5365ec7f85fc",
+      "created_at": "2026-12-09T16:03:20.689Z"
+    },
+    {
       "name_ar": "بيست بت كانز فراخ 400جرام",
       "name_en": "BEST PET CAN CHICKEN ADULT 400G",
       "desc_ar": "",
