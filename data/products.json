@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بروكات باوتش كيتن فراخ 100جرام",
+      "name_en": "PROCAT POUCH KITTEN CHICKEN 100G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 43,
+      "sale_price": null,
+      "stock": 21,
+      "available": true,
+      "image": "images/products/4be29f23-1085-4e6a-a7ce-0eee1637d9ac.jpg",
+      "id": "66500783-20a3-46ef-be6b-272c97af1363",
+      "created_at": "2026-12-09T18:09:07.905Z"
+    },
+    {
       "name_ar": "بروكات باوتش كيتن تونه 100 جرام",
       "name_en": "PROCAT POUCH KITTEN TUNA 100G",
       "desc_ar": "",
