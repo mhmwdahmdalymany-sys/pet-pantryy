@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بروكات باوتش بيف 100جرام",
+      "name_en": "PROCAT POUCH ADULT BEEF 100G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 43,
+      "sale_price": null,
+      "stock": 4,
+      "available": true,
+      "image": "images/products/7458c7b0-bacc-473b-b5f7-6029e1bc1f06.jpg",
+      "id": "c90aae1e-f5e5-4573-9204-5bebc90e2a5c",
+      "created_at": "2026-12-09T18:15:47.566Z"
+    },
+    {
       "name_ar": "بروكات باوتش كيتن فراخ 100جرام",
       "name_en": "PROCAT POUCH KITTEN CHICKEN 100G",
       "desc_ar": "",
