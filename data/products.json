@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيربو 1ك سي فود",
+      "name_en": "BIRBO ADULT 1K SEAFOOD",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 350,
+      "sale_price": 290,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/3b4900ce-f185-450f-9cd5-4932873ec2a4.jpg",
+      "id": "bcf3f47f-0256-4af3-9c70-bb32c1d5f4c9",
+      "created_at": "2026-12-09T18:44:30.460Z"
+    },
+    {
       "name_ar": "كيكي كات رمل بيبي باودر 5لتر",
       "name_en": "KIKICAT LITTER BABY POWDER 5L",
       "desc_ar": "",
