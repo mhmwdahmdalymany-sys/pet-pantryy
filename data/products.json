@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بروكات باوتش سترالايزد فراخ 100جرام",
+      "name_en": "PROCAT POUCH ADULT STERILISED CHICKEN 100G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 43,
+      "sale_price": null,
+      "stock": 10,
+      "available": true,
+      "image": "images/products/8c625295-c827-4b53-8205-4053e1552768.jpg",
+      "id": "11db998c-1189-4580-946c-186b56b80c72",
+      "created_at": "2026-12-09T18:02:16.507Z"
+    },
+    {
       "name_ar": "بروكات باوتش سترالايزد تركي 100جرام",
       "name_en": "PROCAT POUCH ADULT STERILISED TURKEY 100G",
       "desc_ar": "",
