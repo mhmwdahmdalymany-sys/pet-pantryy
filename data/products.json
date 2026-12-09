@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فريسكس باوتش كيتن فراخ 85 جرام",
+      "name_en": "FRISKIES POUCH KITTEN CHICKEN 85G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 45,
+      "sale_price": null,
+      "stock": 25,
+      "available": true,
+      "image": "images/products/7d93c2e2-30eb-4330-b34e-168d2536dbd8.jpg",
+      "id": "faafe270-f51a-428f-a71d-dcc98efc9053",
+      "created_at": "2026-12-09T17:58:32.397Z"
+    },
+    {
       "name_ar": "فريسكس باوتش تركي 85 جرام",
       "name_en": "FRISKIES POUCH ADULT TURKEY 85G",
       "desc_ar": "",
