@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اوبت 10 لتر لافندر",
+      "name_en": "OPET LITTER LAVENDR 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 179,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "af0699de-bff1-4141-8343-31b3380218e6",
+      "created_at": "2026-12-09T20:30:25.054Z"
+    },
+    {
       "name_ar": "اوبت ياسمين 10 لتر",
       "name_en": "OPET LITTER JASMIN 10L",
       "desc_ar": "",
