@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كاتس وايت رمل بيبي باودر 10 لتر",
+      "name_en": "CATSWHITE LITTER BABY POWDER 10 L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 300,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "images/products/47fd6120-9248-4b1a-a856-5af86cb8fbc8.jpg",
+      "id": "49870ba8-14cc-4326-9a6b-5003c37e483f",
+      "created_at": "2026-12-09T18:34:20.659Z"
+    },
+    {
       "name_ar": "ميجاتو رمل لافندر 10 لتر",
       "name_en": "MIGATO LITTER LAVENDER 10L",
       "desc_ar": "",
