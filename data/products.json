@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيست بت تشيكن هيربول 400جرام",
+      "name_en": "BEST PET CAN CHICKEN HAIRBALL ADULT 400G CHUNKS",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 85,
+      "sale_price": null,
+      "stock": 11,
+      "available": true,
+      "image": "images/products/e876e94d-340d-4c41-89e1-3098b1b0fa0e.jpg",
+      "id": "7eb74f06-8cbd-4a45-b607-f93094776f6c",
+      "created_at": "2026-12-09T16:18:43.027Z"
+    },
+    {
       "name_ar": "بيست بت كانز تشيكن كيتن 400جرام",
       "name_en": "BEST PET CAN CHICKEN KITTEN 400G CHUNKS",
       "desc_ar": "",
