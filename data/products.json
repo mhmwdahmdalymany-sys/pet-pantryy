@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيكي تريتس 800جرام",
+      "name_en": "KEKE TREATS 800G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 210,
+      "sale_price": null,
+      "stock": 4,
+      "available": true,
+      "image": "images/products/d04ebfe4-7187-43bf-b5ea-04633958ba71.jpg",
+      "id": "bdc2c4be-6d7b-4f68-922c-02dca70b7a35",
+      "created_at": "2026-12-09T18:49:56.702Z"
+    },
+    {
       "name_ar": "كلب فور بوز فراخ 2ك",
       "name_en": "CLUP4PAWS STERILISED CHICKEN 2K",
       "desc_ar": "",
