@@ -260,7 +260,7 @@
       "category": "dry",
       "price": 350,
       "sale_price": 290,
-      "stock": 0,
+      "stock": 1,
       "available": true,
       "image": "images/products/3b4900ce-f185-450f-9cd5-4932873ec2a4.jpg",
       "id": "bcf3f47f-0256-4af3-9c70-bb32c1d5f4c9",
