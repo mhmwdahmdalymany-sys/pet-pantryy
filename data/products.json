@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بروكات كان تشيكن كيتن 415جرام",
+      "name_en": "PROCAT CAN CHICKEN KITTEN 415G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 110,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "images/products/c16760d1-bb28-4892-be71-477c83add6cf.jpg",
+      "id": "175f37c2-845f-4744-b357-c715dddb4321",
+      "created_at": "2026-12-09T16:30:31.754Z"
+    },
+    {
       "name_ar": "بروكات كان فراخ 415جرام",
       "name_en": "PROCAT CAN CHICKEN ADULT  415G",
       "desc_ar": "",
