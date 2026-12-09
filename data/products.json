@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فيلوس كان باتيه 400جرام",
+      "name_en": "FILOS CHICKEN PATE ADULT CAT 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 85,
+      "sale_price": null,
+      "stock": 5,
+      "available": true,
+      "image": "images/products/b7014bde-20a6-436c-ad42-fef2323b211a.jpg",
+      "id": "756f836e-c7ea-42f4-87a6-5543651389c4",
+      "created_at": "2026-12-09T15:40:31.262Z"
+    },
+    {
       "name_ar": "فيلوس كان قطع 400جرام",
       "name_en": "FILOS CAN CHICKEN CHUNKIES ADULT CAT 405G",
       "desc_ar": "",
