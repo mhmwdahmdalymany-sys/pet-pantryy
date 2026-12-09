@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كات بوم لافندر 10لتر",
+      "name_en": "CATBOOM LAVENDER 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 250,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "images/products/8bf01b3e-073b-4d0b-903b-8392c0b788e3.jpg",
+      "id": "1527f104-2165-466a-83eb-89628d836b65",
+      "created_at": "2026-12-09T14:34:22.664Z"
+    },
+    {
       "name_ar": "كات بوم 5لتر بريحه الياسمين",
       "name_en": "CATBOOM LITTER JASMIN 5L",
       "desc_ar": "",
