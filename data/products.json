@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بروتكت لاين شامبو تفاح 500مل",
+      "name_en": "PROTECT LINE SHAMPO 500M APPLE",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 190,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/a08948ce-27d7-4d17-afcb-fb4f674b7b35.jpg",
+      "id": "8adcccdd-0756-485f-b4d7-3a2c9ccd050d",
+      "created_at": "2026-12-09T19:22:18.945Z"
+    },
+    {
       "name_ar": "فيرا شامبو تفاح 500مل",
       "name_en": "VERA SHAMPO APPLE 500ML",
       "desc_ar": "",
