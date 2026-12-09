@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اوبت 5لتر ورد",
+      "name_en": "OPET LITTER ROSE 5L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 92,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "",
+      "id": "1f4b146f-c3c8-4bd2-92f9-c1ffd23f0575",
+      "created_at": "2026-12-09T20:33:56.388Z"
+    },
+    {
       "name_ar": "اوبت 5 لتر نعناع",
       "name_en": "OPET LITTER MINT 5L",
       "desc_ar": "",
