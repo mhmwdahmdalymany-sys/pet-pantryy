@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بروكات باوتش بط 100جرام",
+      "name_en": "PROCAT POUCH ADULT DUCK 100G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 43,
+      "sale_price": null,
+      "stock": 19,
+      "available": true,
+      "image": "images/products/f12272e9-4e56-40ce-a098-1305f69862d0.jpg",
+      "id": "b17f1c8f-2421-40db-9d0c-908b253d0375",
+      "created_at": "2026-12-09T18:18:10.030Z"
+    },
+    {
       "name_ar": "بروكات باوتش تشيكن 100جرام",
       "name_en": "PROCAT POUCH ADULT CHICKEN AND LIVER 100G",
       "desc_ar": "",
