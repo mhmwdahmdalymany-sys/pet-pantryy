@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بوروبت قطط",
+      "name_en": "PORO PET FOR CATS",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 45,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "images/products/894bb7c8-5c68-4712-9804-3f7b72797c1a.jpg",
+      "id": "408f3347-db3f-4f4b-bf14-e9ebf874cfa7",
+      "created_at": "2026-12-09T14:36:06.181Z"
+    },
+    {
       "name_ar": "كات بوم لافندر 10لتر",
       "name_en": "CATBOOM LAVENDER 10L",
       "desc_ar": "",
