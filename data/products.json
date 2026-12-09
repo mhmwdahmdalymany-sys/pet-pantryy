@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فيلكس باوتش بيف 85جرام",
+      "name_en": "FELIX POUCH ADULT BEEF 85G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 55,
+      "sale_price": null,
+      "stock": 22,
+      "available": true,
+      "image": "images/products/62a6af57-c01a-47ad-a3de-6d78e385ea1b.jpg",
+      "id": "6dd69904-7f06-468f-83cd-f2178eec0d80",
+      "created_at": "2026-12-09T17:48:15.022Z"
+    },
+    {
       "name_ar": "فيلكس باوتش تونه 85 جرام",
       "name_en": "FELIX POUCH ADULT TUNA 85G",
       "desc_ar": "",
