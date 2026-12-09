@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كات بوم صابون 10 لتر",
+      "name_en": "CATMOON LITTER SOAP 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 235,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "b6f9dc34-5e85-4a45-a10d-fb4f3bd7f37c",
+      "created_at": "2026-12-09T20:16:19.263Z"
+    },
+    {
       "name_ar": "كات بوم بيبي بودر 10 لتر",
       "name_en": "CATMOON LITTER BABY POWDER 10L",
       "desc_ar": "",
