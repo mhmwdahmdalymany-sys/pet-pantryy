@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اوبت 10 لتر ورد",
+      "name_en": "OPET LITTER ROSE 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 179,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "f395c199-717f-4152-89b0-f59f444951db",
+      "created_at": "2026-12-09T20:27:18.605Z"
+    },
+    {
       "name_ar": "اوبت 20 لتر ياسمين",
       "name_en": "OPET LITTER JASMIN 20L",
       "desc_ar": "",
