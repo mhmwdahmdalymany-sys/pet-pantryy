@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "سيمبا رمل كريستال 3.6لتر",
+      "name_en": "SIMPA LITTER 3.6L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 130,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/2ed5603c-3900-4c53-b4cf-908327918a5f.jpg",
+      "id": "051caa06-fcd5-4134-9e6b-e0ecf580101a",
+      "created_at": "2026-12-09T19:18:24.448Z"
+    },
+    {
       "name_ar": "اومني جارد كان تشيكن 400جرام",
       "name_en": "OMNI GAURD CAN CHICKEN 400G",
       "desc_ar": "",
