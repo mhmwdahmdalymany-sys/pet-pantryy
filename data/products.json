@@ -9,7 +9,7 @@
       "price": 45,
       "sale_price": null,
       "stock": 32,
-      "available": false,
+      "available": true,
       "image": "images/products/411d90d9-72fa-463e-ae0f-70218143fbc8.jpg",
       "id": "7f451a80-26bd-4445-8a7e-90cddf0b53b3",
       "created_at": "2026-12-09T14:42:57.927Z"
