@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فريسكس باوتش سلمون 85 جرام",
+      "name_en": "FRISKIES POUCH ADULT SALMON 85G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 45,
+      "sale_price": null,
+      "stock": 17,
+      "available": true,
+      "image": "images/products/b08d59db-5468-4bc3-be7f-508270ffa567.jpg",
+      "id": "e90c001e-ca8a-4380-95d2-03b7c58bc4e2",
+      "created_at": "2026-12-09T17:52:53.883Z"
+    },
+    {
       "name_ar": "فريسكس باوتش بيف 85 جرام",
       "name_en": "FRISKIES POUCH ADULT BEEF 85G",
       "desc_ar": "",
