@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كول كات رمل 5لتر",
+      "name_en": "COOLCAT LITTER 5L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 45,
+      "sale_price": null,
+      "stock": 11,
+      "available": true,
+      "image": "images/products/7b37476e-a100-45de-9bc8-c3cbe70dd66b.jpg",
+      "id": "9aa350e2-8b5d-4643-8970-ac2e986d8c4d",
+      "created_at": "2026-12-09T18:22:10.441Z"
+    },
+    {
       "name_ar": "ماس رمل 10 لتر لافندر",
       "name_en": "MASS LITTER 10L LAVENDER",
       "desc_ar": "",
