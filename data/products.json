@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اوبت 20 لتر لافندر",
+      "name_en": "OPET LITTER LAVENDER 20L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 345,
+      "sale_price": null,
+      "stock": 4,
+      "available": true,
+      "image": "",
+      "id": "c6848c0a-4cae-4cb6-854e-a5f039351acb",
+      "created_at": "2026-12-09T20:20:17.797Z"
+    },
+    {
       "name_ar": "اوبت 20 لتر ورد",
       "name_en": "OPET LITTER ROSE 20L",
       "desc_ar": "",
