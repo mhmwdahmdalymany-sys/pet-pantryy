@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اومني جارد سبراي هوم 3.1",
+      "name_en": "OMNI GAURD 650ML SMART HOME CLEANER 3 IN 1",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 105,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/eb635b58-bfce-48c3-ac61-f2239d8df836.jpg",
+      "id": "2b5f17c5-826c-45f3-962b-0b9017000cfa",
+      "created_at": "2026-12-09T15:36:47.187Z"
+    },
+    {
       "name_ar": "اومني جارد سبراي حشرات 30مل",
       "name_en": "OMNI GAURD FLEA AND TICK SPRAY 30ML",
       "desc_ar": "",
