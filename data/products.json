@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فريسكس فراخ  300جرام",
+      "name_en": "FRISKIES CHICKEN 300G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 105,
+      "sale_price": null,
+      "stock": 6,
+      "available": true,
+      "image": "images/products/161c7d7c-8808-44d1-b6bd-767a33445a6f.jpg",
+      "id": "80bf620d-b1a2-49f3-b60b-1b5c9bfc1ef8",
+      "created_at": "2026-12-09T19:13:54.881Z"
+    },
+    {
       "name_ar": "اومني جارد رمل لافندر 5لتر",
       "name_en": "OMNI GAURD LITTER LAVENDER 5L",
       "desc_ar": "",
