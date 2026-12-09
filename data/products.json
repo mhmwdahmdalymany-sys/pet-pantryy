@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "تروتيست رمل كريستال 5لتر",
+      "name_en": "TRUE TEST LITTER 5L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 275,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/31e84f7f-dfe1-4e67-89b4-9dcd97767b6f.jpg",
+      "id": "0133627b-aaa6-4be2-a47f-c096ed06cb56",
+      "created_at": "2026-12-09T19:14:54.193Z"
+    },
+    {
       "name_ar": "فريسكس فراخ  300جرام",
       "name_en": "FRISKIES CHICKEN 300G",
       "desc_ar": "",
