@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كتكوته رمل خشب 5لتر",
+      "name_en": "KATCOTA 5L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 65,
+      "sale_price": null,
+      "stock": 4,
+      "available": true,
+      "image": "images/products/d9510f63-0222-4121-8f21-3576169ccf77.jpg",
+      "id": "f69688a4-5fba-4a7b-80c7-094c1948dd84",
+      "created_at": "2026-12-09T15:56:51.012Z"
+    },
+    {
       "name_ar": "رمله خشب كتكوته 15لتر",
       "name_en": "KATCOTA 15L",
       "desc_ar": "",
