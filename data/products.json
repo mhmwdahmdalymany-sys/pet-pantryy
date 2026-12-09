@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "ميجاتو رمل لافندر 10 لتر",
+      "name_en": "MIGATO LITTER LAVENDER 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 220,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/3f0e13bb-4428-4028-afe2-86d10d69087c.jpg",
+      "id": "5d9a50e3-59b9-4d56-88ee-dd50445970e1",
+      "created_at": "2026-12-09T18:30:37.283Z"
+    },
+    {
       "name_ar": "ميجاتو رمل ياسمين5لتر",
       "name_en": "MIGATO LITTER JASMIN 5L",
       "desc_ar": "",
