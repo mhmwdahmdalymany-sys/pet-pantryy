@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فريسكس باوتش بيف 85 جرام",
+      "name_en": "FRISKIES POUCH ADULT BEEF 85G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 45,
+      "sale_price": null,
+      "stock": 23,
+      "available": true,
+      "image": "images/products/f8bd4730-ce75-4c6d-b564-fbc20290e334.jpg",
+      "id": "258ee478-8816-401b-a002-6c43f9765911",
+      "created_at": "2026-12-09T17:51:38.398Z"
+    },
+    {
       "name_ar": "فريسكس باوتش فراخ 85جرام",
       "name_en": "FRISKIES POUCH ADULT CHICKEN 85G",
       "desc_ar": "",
