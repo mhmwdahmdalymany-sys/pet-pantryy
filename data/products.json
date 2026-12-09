@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بروكات كان تونه 400جرام",
+      "name_en": "PROCAT CAN TUNA ADULT 415G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 70,
+      "sale_price": null,
+      "stock": 20,
+      "available": true,
+      "image": "images/products/4e21b646-9b52-4668-ba9d-1e817b166140.jpg",
+      "id": "beb2b171-7bcd-4bd4-83de-ecabf419df90",
+      "created_at": "2026-12-09T16:26:37.372Z"
+    },
+    {
       "name_ar": "كيبي كانز لحم عجل 400جرام",
       "name_en": "KIPPY CAN PATE VEAL 400G",
       "desc_ar": "",
