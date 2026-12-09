@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اوبت 20 لتر ياسمين",
+      "name_en": "OPET LITTER JASMIN 20L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 345,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "87686444-eb0e-4b99-829b-45cd222186c7",
+      "created_at": "2026-12-09T20:25:34.425Z"
+    },
+    {
       "name_ar": "اوبت 20 لتر ليمون",
       "name_en": "OPET LITTER LEMON 20L",
       "desc_ar": "",
