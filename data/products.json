@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رمله خشب كتكوته 15لتر",
+      "name_en": "KATCOTA 15L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 165,
+      "sale_price": null,
+      "stock": 15,
+      "available": true,
+      "image": "images/products/617b5bb4-8cad-4f8d-93a4-b6d3fee6e688.jpg",
+      "id": "5e50489f-f7b3-4556-8604-5f1ee1296415",
+      "created_at": "2026-12-09T15:54:52.141Z"
+    },
+    {
       "name_ar": "يامي كانز فراخ 400جرام",
       "name_en": "YUMMY CAN CHICKEN GRAVY",
       "desc_ar": "",
