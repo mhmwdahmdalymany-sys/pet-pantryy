@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اومني جارد سبراي حشرات 30مل",
+      "name_en": "OMNI GAURD FLEA AND TICK SPRAY 30ML",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 60,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/1ce13fa6-5a09-4b7d-ac5c-c687cfd9b56d.jpg",
+      "id": "30154feb-b5cc-4580-a1ec-f793ca8eddcd",
+      "created_at": "2026-12-09T15:35:29.580Z"
+    },
+    {
       "name_ar": "اومني جارد 40وايبس",
       "name_en": "OMNI GAURD 40 WIBES",
       "desc_ar": "",
