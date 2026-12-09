@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "تشات تشات فراخ 900جرام",
+      "name_en": "CHAT CHAT ADULT CHICKEN 900G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 230,
+      "sale_price": null,
+      "stock": 5,
+      "available": true,
+      "image": "images/products/9cdb6f95-0b77-4d96-ac4f-2e05f68a7535.jpg",
+      "id": "95369abe-09fd-4702-b901-462c06a7602f",
+      "created_at": "2026-12-09T18:58:03.626Z"
+    },
+    {
       "name_ar": "تشات تشات تونه 2 ك",
       "name_en": "CHAT CHAT ADULT TUNA 2K",
       "desc_ar": "",
