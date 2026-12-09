@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "تشات تشات فراخ 2ك",
+      "name_en": "CHAT CHAT ADULT CHICKEN 2K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 460,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "images/products/a7e24c3b-7491-47bf-89d1-53101985f9c1.jpg",
+      "id": "cf3c9799-b84c-4621-a9e0-f5e4afd6fbd1",
+      "created_at": "2026-12-09T18:53:56.912Z"
+    },
+    {
       "name_ar": "كيكي عادي 800جرام",
       "name_en": "KEKE NORMAL 800G",
       "desc_ar": "",
