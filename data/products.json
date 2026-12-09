@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كات بوم بيبي بودر 10 لتر",
+      "name_en": "CATMOON LITTER BABY POWDER 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 235,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "",
+      "id": "ef61e8fd-2324-4840-9980-16391a813c4a",
+      "created_at": "2026-12-09T20:15:11.111Z"
+    },
+    {
       "name_ar": "كات بوم اورانج 10لتر",
       "name_en": "CATMOON LITTER ORANGE 10L",
       "desc_ar": "",
