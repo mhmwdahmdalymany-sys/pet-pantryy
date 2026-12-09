@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كلب فور بوز فراخ 2ك",
+      "name_en": "CLUP4PAWS STERILISED CHICKEN 2K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 875,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/0023688a-2abd-4c27-950d-03a31080d7c3.jpg",
+      "id": "e856a374-d7e3-4f14-998a-912341eade61",
+      "created_at": "2026-12-09T18:48:31.168Z"
+    },
+    {
       "name_ar": "بيوي سمك 1ك",
       "name_en": "BEWI CAT ADULT FISH 1K",
       "desc_ar": "",
