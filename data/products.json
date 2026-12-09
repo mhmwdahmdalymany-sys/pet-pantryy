@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كات بوم اورانج 10لتر",
+      "name_en": "CATMOON LITTER ORANGE 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 235,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "84736658-4494-4c10-a8b7-a1ef71dd650b",
+      "created_at": "2026-12-09T20:13:54.512Z"
+    },
+    {
       "name_ar": "كات بوم لافندر 5 لتر",
       "name_en": "CATMOON LITTER LAVENDER 5L",
       "desc_ar": "",
