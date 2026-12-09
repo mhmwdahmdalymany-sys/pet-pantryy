@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فيلكس باوتش تونه 85 جرام",
+      "name_en": "FELIX POUCH ADULT TUNA 85G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 55,
+      "sale_price": null,
+      "stock": 18,
+      "available": true,
+      "image": "images/products/396e5199-c00d-4351-b97b-cfb0261ff69c.jpg",
+      "id": "942c23c8-bbe8-4f8e-b802-36dd5c00d336",
+      "created_at": "2026-12-09T17:44:38.608Z"
+    },
+    {
       "name_ar": "فيلكس باوتش كيتن فراخ 85جرام",
       "name_en": "FELIX POUCH KITTEN CHICKEN IN GELLY 85G",
       "desc_ar": "",
