@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فيرا شامبو تفاح 500مل",
+      "name_en": "VERA SHAMPO APPLE 500ML",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 140,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/4dad38e4-8b94-4c87-a8d2-428e83218ff5.jpg",
+      "id": "d6a4992f-5a5c-46f1-b814-cb8537eb5058",
+      "created_at": "2026-12-09T19:21:15.047Z"
+    },
+    {
       "name_ar": "سيمبا رمل كريستال 3.6لتر",
       "name_en": "SIMPA LITTER 3.6L",
       "desc_ar": "",
