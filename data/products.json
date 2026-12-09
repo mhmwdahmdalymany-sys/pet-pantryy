@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "لابوبو معطر رمل بيبي باودر",
+      "name_en": "LABUBU BABY POWDER",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 55,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/4fa0d919-51a0-49c3-9d16-6cbadbad3eab.jpg",
+      "id": "4d56575a-cdf0-49f8-9ff1-95ce07675ef0",
+      "created_at": "2026-12-09T14:37:48.765Z"
+    },
+    {
       "name_ar": "بوروبت قطط",
       "name_en": "PORO PET FOR CATS",
       "desc_ar": "",
