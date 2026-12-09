@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كول كات رمل 10 لتر",
+      "name_en": "COOLCAT LITTER 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 75,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "images/products/cbd80580-a671-4cc0-a805-166d89c915cf.jpg",
+      "id": "05554ef5-695a-40f4-90ef-b39a0b5880da",
+      "created_at": "2026-12-09T18:27:15.021Z"
+    },
+    {
       "name_ar": "كول كات رمل 5لتر",
       "name_en": "COOLCAT LITTER 5L",
       "desc_ar": "",
