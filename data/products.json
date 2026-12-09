@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيست بت كانز سلمون 400جرام",
+      "name_en": "BEST PET CAN CHICKEN KITTEN 400G CHUNKS",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 85,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/95d418f4-d0cf-43b5-9b2e-c27820c1335f.jpg",
+      "id": "95a8c081-05de-486c-87b8-d9192fa3db55",
+      "created_at": "2026-12-09T16:13:29.777Z"
+    },
+    {
       "name_ar": "بيست يت كانز لامب 400جرام",
       "name_en": "BEST PET CAN LAMB ADULT 400G",
       "desc_ar": "",
