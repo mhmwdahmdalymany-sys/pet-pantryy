@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيكي كات رمل بيبي باودر 5لتر",
+      "name_en": "KIKICAT LITTER BABY POWDER 5L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 135,
+      "sale_price": null,
+      "stock": 5,
+      "available": true,
+      "image": "images/products/e93db442-3fae-4e38-bc29-6dc49faeb320.jpg",
+      "id": "a1f1874e-e783-410c-822e-524d789d0dd2",
+      "created_at": "2026-12-09T18:42:22.810Z"
+    },
+    {
       "name_ar": "كيكي كات رمل لافندر 20 لتر",
       "name_en": "KIKICAT LITTER LAVENDER 20L",
       "desc_ar": "",
