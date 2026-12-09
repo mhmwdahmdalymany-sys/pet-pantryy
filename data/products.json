@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "جيني وايبس صبار لقطط",
+      "name_en": "GENIE FOR CATS WIPES",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 60,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/1b1674d8-c42e-48b4-be0a-83f3793b11fe.jpg",
+      "id": "67a5d093-0f00-4f5d-b246-d446e2025a8f",
+      "created_at": "2026-12-09T19:50:47.810Z"
+    },
+    {
       "name_ar": "بروتكت لاين شامبو تفاح 500مل",
       "name_en": "PROTECT LINE SHAMPO 500M APPLE",
       "desc_ar": "",
