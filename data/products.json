@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "جيني وايبس صبار للكلاب",
+      "name_en": "GENIE FOR DOGS WIPES",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 60,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/e6347af1-2be2-41a1-b3b9-c17dfec8b01d.jpg",
+      "id": "912960ee-4026-4404-aaf9-da3310a022b4",
+      "created_at": "2026-12-09T19:53:55.618Z"
+    },
+    {
       "name_ar": "جيني وايبس صبار لقطط",
       "name_en": "GENIE FOR CATS WIPES",
       "desc_ar": "",
