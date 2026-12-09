@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كاتس وايت كربون 10 لتر",
+      "name_en": "CATS WHITE CARBON 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 345,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "images/products/d8284229-4e35-4320-9a0b-52525681be6a.jpg",
+      "id": "70106471-100b-4964-8363-bad06db2acda",
+      "created_at": "2026-12-09T19:11:33.186Z"
+    },
+    {
       "name_ar": "تشات تشات تونه 900 جرام",
       "name_en": "CHAT CHAT ADULT TUNA 900G",
       "desc_ar": "",
