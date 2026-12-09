@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيبي كانز فراخ باتيه 400جرام",
+      "name_en": "KIPPY CAN PATE CHICKEN 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 110,
+      "sale_price": null,
+      "stock": 28,
+      "available": true,
+      "image": "images/products/b7d0cde5-b601-4be2-944e-d3a372deceb1.jpg",
+      "id": "1a994238-c4aa-4491-8f0d-87b6028a9745",
+      "created_at": "2026-12-09T16:20:28.459Z"
+    },
+    {
       "name_ar": "بيست بت تشيكن هيربول 400جرام",
       "name_en": "BEST PET CAN CHICKEN HAIRBALL ADULT 400G CHUNKS",
       "desc_ar": "",
