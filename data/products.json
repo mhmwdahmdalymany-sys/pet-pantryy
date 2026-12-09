@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بلوبو كانز لحم 400جرام",
+      "name_en": "BLUBO CAN MEAT CHUNKIES 415G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 44,
+      "sale_price": null,
+      "stock": 4,
+      "available": true,
+      "image": "images/products/8245c9e6-47ee-4d63-a124-206f2af742ad.jpg",
+      "id": "889cc047-fb73-40a3-b6fb-34c03e160913",
+      "created_at": "2026-12-09T15:50:30.274Z"
+    },
+    {
       "name_ar": "بلوبو كان تونه 400جرام",
       "name_en": "BLUBO CAN TUNA  CHUNKIES 415G",
       "desc_ar": "",
