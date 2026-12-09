@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيست بت كانز فراخ 400جرام",
+      "name_en": "BEST PET CAN CHICKEN ADULT 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 58,
+      "sale_price": null,
+      "stock": 28,
+      "available": true,
+      "image": "images/products/c8b4f93f-323a-434a-98a4-6902cb0f85d7.jpg",
+      "id": "f6a92896-41a8-43e5-98c6-4bdc91291fe2",
+      "created_at": "2026-12-09T16:01:57.326Z"
+    },
+    {
       "name_ar": "كتكوته رمل خشب 5لتر",
       "name_en": "KATCOTA 5L",
       "desc_ar": "",
