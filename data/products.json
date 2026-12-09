@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اوبت 20 لتر ورد",
+      "name_en": "OPET LITTER ROSE 20L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 345,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "",
+      "id": "bd1ad5b8-70ac-42c4-a012-c7dba41ed486",
+      "created_at": "2026-12-09T20:17:44.339Z"
+    },
+    {
       "name_ar": "كات بوم صابون 10 لتر",
       "name_en": "CATMOON LITTER SOAP 10L",
       "desc_ar": "",
