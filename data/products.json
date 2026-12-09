@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اومني جارد شامبو 250مل",
+      "name_en": "SHAMPOO OMNI GAURD 250ML",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 115,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "images/products/86bb9772-36e6-487b-acef-ccc4ebee373a.jpg",
+      "id": "f00e0567-26a6-452c-8d7a-9416aab596cb",
+      "created_at": "2026-12-09T15:27:14.566Z"
+    },
+    {
       "name_ar": "اومني جارد شامبو 80مل",
       "name_en": "SHAMPOO OMNI GAURD ANTI PARASITIC 80ML",
       "desc_ar": "",
