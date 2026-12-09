@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيوي سمك 1ك",
+      "name_en": "BEWI CAT ADULT FISH 1K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 330,
+      "sale_price": null,
+      "stock": 6,
+      "available": true,
+      "image": "images/products/bc5aab7a-5c42-441c-9939-3fd08e04bab5.jpg",
+      "id": "c56e2998-3262-472d-8a2d-f34e3aeb5909",
+      "created_at": "2026-12-09T18:46:28.879Z"
+    },
+    {
       "name_ar": "بيربو 1ك سي فود",
       "name_en": "BIRBO ADULT 1K SEAFOOD",
       "desc_ar": "",
