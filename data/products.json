@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "لابوبو معطر رمل ليمون",
+      "name_en": "LA BUBU LEMON LITTER DEODORIZER",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 55,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/c4ea7fce-fd08-41cb-804b-8d64dd5d489a.jpg",
+      "id": "fb249f4c-8add-4fc8-b94f-25ffa93cc689",
+      "created_at": "2026-12-09T14:39:20.156Z"
+    },
+    {
       "name_ar": "لابوبو معطر رمل بيبي باودر",
       "name_en": "LABUBU BABY POWDER",
       "desc_ar": "",
