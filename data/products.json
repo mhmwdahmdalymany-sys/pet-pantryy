@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اومني جارد كان تشيكن 400جرام",
+      "name_en": "OMNI GAURD CAN CHICKEN 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 45,
+      "sale_price": null,
+      "stock": 8,
+      "available": true,
+      "image": "images/products/6deada67-0786-49bc-91df-8ba81d203224.jpg",
+      "id": "c1f55021-0d85-4a11-950f-7a68f1465ac7",
+      "created_at": "2026-12-09T19:16:52.163Z"
+    },
+    {
       "name_ar": "تروتيست رمل كريستال 5لتر",
       "name_en": "TRUE TEST LITTER 5L",
       "desc_ar": "",
