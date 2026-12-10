@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "لونا جولد 5 لتر لافندر",
+      "name_en": "LUNA GOLD LITTER LAVENDER PURPLE 5L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 95,
+      "sale_price": null,
+      "stock": 13,
+      "available": true,
+      "image": "images/products/8bb97781-8065-4f32-81a3-8fe2a2e898e6.jpg",
+      "id": "072a0404-4551-4167-9590-64ea2c7cd1df",
+      "created_at": "2026-12-10T20:21:46.808Z"
+    },
+    {
       "name_ar": "لونا جولد 10 لتر  تفاح",
       "name_en": "LUNA GOLD LITTER apple green 10L",
       "desc_ar": "",
