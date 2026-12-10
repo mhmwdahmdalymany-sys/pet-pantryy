@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "لونا جولد 10 لتر  تفاح",
+      "name_en": "LUNA GOLD LITTER apple green 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 180,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "images/products/f6757db7-47e9-48ef-8d36-24542e69432b.jpg",
+      "id": "a2d281e4-1b25-4d5d-bbce-cc56ebcdd234",
+      "created_at": "2026-12-10T20:17:34.992Z"
+    },
+    {
       "name_ar": "لونا جولد 10 لتر  صابون",
       "name_en": "LUNA GOLD LITTER SOAP BLUE 10L",
       "desc_ar": "",
