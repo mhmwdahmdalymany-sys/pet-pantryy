@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "لونا جولد 10 لتر  صابون",
+      "name_en": "LUNA GOLD LITTER SOAP BLUE 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 180,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "images/products/ed742251-ac25-4866-97c9-ad84126fffd1.jpg",
+      "id": "6dce194b-5dc5-4a0d-accd-f39987204a36",
+      "created_at": "2026-12-10T20:15:50.946Z"
+    },
+    {
       "name_ar": "لونا جولد ليمون 10 لتر",
       "name_en": "LUNA GOLD LITTER LEMON YELLOW 10L",
       "desc_ar": "",
