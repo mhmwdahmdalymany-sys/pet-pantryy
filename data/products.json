@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "لونا جولد ليمون 10 لتر",
+      "name_en": "LUNA GOLD LITTER LEMON YELLOW 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 180,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "images/products/dbe1fddb-0d8f-4f9b-b8bc-e89d3212e7b1.jpg",
+      "id": "729ef8d0-3751-49a7-85de-d50a01bc5753",
+      "created_at": "2026-12-10T20:15:01.067Z"
+    },
+    {
       "name_ar": "لونا جولد 10 لتر ورد",
       "name_en": "LUNA GOLD LITTER ROSE RED 10L",
       "desc_ar": "",
