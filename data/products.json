@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين جاسترو فايبر 2ك",
+      "name_en": "ROYAL CANIN GASTRO FIBER 2K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 2820,
+      "sale_price": 2600,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "957f15f8-6855-4a6e-946c-42ee0cd43c97",
+      "created_at": "2026-12-11T16:16:12.113Z"
+    },
+    {
       "name_ar": "رويال كانين جاسترو فايبر 400 جرام",
       "name_en": "ROYAL CANIN GASTRO FIBER 400G",
       "desc_ar": "",
