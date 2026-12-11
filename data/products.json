@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيربو 1ك استرلايزد",
+      "name_en": "BIRBO ADULT 1K SEAFOOD",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 290,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "8cd2ee8b-54cb-4a03-ae49-98842bc646bb",
+      "created_at": "2026-12-11T15:39:14.409Z"
+    },
+    {
       "name_ar": "دراي انتر نرتي 3ك استرلايزد بطعم التونه والفراخ",
       "name_en": "INTER INTER NURTI STERILIZED 3K TUNA , RICE AND CHICKEN",
       "desc_ar": "",
