@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين يوريناري S/O  كيلو ونص",
+      "name_en": "ROYAL CANIN URINARY S\\O 1.5K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 1920,
+      "sale_price": 1790,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "ec4e198b-b089-40e2-b314-aa09baf9bf06",
+      "created_at": "2026-12-11T16:13:20.826Z"
+    },
+    {
       "name_ar": "رويال كانين رينال 2ك",
       "name_en": "ROYAL CANIN RENAL 2K",
       "desc_ar": "",
