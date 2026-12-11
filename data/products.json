@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "باوتش رينال رويال كانين 85جرام",
+      "name_en": "ROYAL CANIN POUCH RENAL CHICKEN 85G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 135,
+      "sale_price": 125,
+      "stock": 15,
+      "available": true,
+      "image": "",
+      "id": "4044b2a1-5646-49f9-9654-f3ea7c0ecfbc",
+      "created_at": "2026-12-11T16:18:03.882Z"
+    },
+    {
       "name_ar": "رويال كانين جاسترو فايبر 2ك",
       "name_en": "ROYAL CANIN GASTRO FIBER 2K",
       "desc_ar": "",
