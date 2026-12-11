@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كانز ريكافري 195جرام",
+      "name_en": "ROYAL CANIN CAN RECOVERY 195g",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 295,
+      "sale_price": 275,
+      "stock": 6,
+      "available": true,
+      "image": "",
+      "id": "0a63f2f3-6800-49b1-84a0-c6d1a16485fe",
+      "created_at": "2026-12-11T16:20:15.029Z"
+    },
+    {
       "name_ar": "باوتش رينال رويال كانين 85جرام",
       "name_en": "ROYAL CANIN POUCH RENAL CHICKEN 85G",
       "desc_ar": "",
