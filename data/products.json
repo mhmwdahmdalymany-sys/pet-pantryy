@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "طوق بني",
+      "name_en": "طوق بني",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 20,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "122fc09a-378c-49ca-a8bd-ee959fe48670",
+      "created_at": "2026-12-11T18:51:55.500Z"
+    },
+    {
       "name_ar": "فرشة بخار",
       "name_en": "فرشة بخار",
       "desc_ar": "",
