@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "طوق ازرق",
+      "name_en": "طوق ازرق",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 20,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "2e1885d2-60c8-4d73-95a1-816d98abefe5",
+      "created_at": "2026-12-11T18:54:18.303Z"
+    },
+    {
       "name_ar": "طوق احمر",
       "name_en": "طوق احمر",
       "desc_ar": "",
