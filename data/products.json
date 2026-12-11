@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين يوريناري كير 2ك",
+      "name_en": "ROYAL CANIN URINARY CARE 2K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 2400,
+      "sale_price": 2210,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "30c86bce-973b-4c19-9044-9b61037adafe",
+      "created_at": "2026-12-11T15:58:55.695Z"
+    },
+    {
       "name_ar": "رويال كانين يوريناري كير 400 جرام",
       "name_en": "ROYAL CANIN URINARY CARE 400G",
       "desc_ar": "",
