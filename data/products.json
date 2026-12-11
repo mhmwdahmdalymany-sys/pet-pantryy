@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فرشة بخار",
+      "name_en": "فرشة بخار",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 100,
+      "sale_price": 75,
+      "stock": 3,
+      "available": true,
+      "image": "",
+      "id": "f18aedbd-28ea-4518-b671-e3a1418e21a5",
+      "created_at": "2026-12-11T16:23:48.922Z"
+    },
+    {
       "name_ar": "اومني جارد كانز فراخ 400 جرام",
       "name_en": "OMNI GAURD CAN CHICKEN 400G",
       "desc_ar": "",
