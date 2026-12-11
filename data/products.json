@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "دودزي كيتن 1ك فراخ",
+      "name_en": "DOODZY KITTEN 1K CHICKEN",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 105,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "38242ea9-79d6-4986-91a6-e1938afaa196",
+      "created_at": "2026-12-11T15:42:29.240Z"
+    },
+    {
       "name_ar": "دودزي كلاسيك 1ك فراخ",
       "name_en": "DOODZY CLASSIC 1K CHICKEN",
       "desc_ar": "",
