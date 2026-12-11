@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "دودزي كلاسيك 1ك فراخ",
+      "name_en": "DOODZY CLASSIC 1K CHICKEN",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 92,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "793bffe9-4d38-440d-ae15-6181707a8b90",
+      "created_at": "2026-12-11T15:40:29.628Z"
+    },
+    {
       "name_ar": "بيربو 1ك استرلايزد",
       "name_en": "BIRBO ADULT 1K SEAFOOD",
       "desc_ar": "",
