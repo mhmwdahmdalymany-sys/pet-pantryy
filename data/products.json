@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين هيربول 400جرام",
+      "name_en": "ROYAL CANIN HAIRBALL 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 560,
+      "sale_price": 520,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "690c5f06-975a-47c8-b50b-e1356479ef16",
+      "created_at": "2026-12-11T15:45:43.921Z"
+    },
+    {
       "name_ar": "دودزي كيتن 1ك فراخ",
       "name_en": "DOODZY KITTEN 1K CHICKEN",
       "desc_ar": "",
