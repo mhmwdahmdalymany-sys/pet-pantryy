@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين يوريناري كير 400 جرام",
+      "name_en": "ROYAL CANIN URINARY CARE 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 560,
+      "sale_price": 520,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "251c9f23-5c8b-415b-9c4e-dc636b058fad",
+      "created_at": "2026-12-11T15:56:34.025Z"
+    },
+    {
       "name_ar": "رويال كانين بيرشن 400 جرام",
       "name_en": "ROYAL CANIN PERSIAN 400G",
       "desc_ar": "",
