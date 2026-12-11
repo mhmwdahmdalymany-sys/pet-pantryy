@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين استرلايزد 400 جرام",
+      "name_en": "ROYAL CANIN STERILISED 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 445,
+      "sale_price": 400,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "c023b600-cf03-491c-a95a-6663e81ef8b1",
+      "created_at": "2026-12-11T15:50:40.855Z"
+    },
+    {
       "name_ar": "رويال كانين هيربول 2ك",
       "name_en": "ROYAL CANIN HAIRBALL 2K",
       "desc_ar": "",
