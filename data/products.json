@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين بيرشن 400 جرام",
+      "name_en": "ROYAL CANIN PERSIAN 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 535,
+      "sale_price": 500,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "1bb2acf8-8e04-4f1f-a8fb-93ca800f86c4",
+      "created_at": "2026-12-11T15:55:04.565Z"
+    },
+    {
       "name_ar": "رويال كانين  سترلايزد 2ك",
       "name_en": "ROYAL CANIN STERILISED 2K",
       "desc_ar": "",
