@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين  دايجستيف 2ك",
+      "name_en": "ROYAL CANIN DIGESTIVE 2K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 2400,
+      "sale_price": 2210,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "9ec76c3b-011c-4f57-a598-b7265cbff18c",
+      "created_at": "2026-12-11T16:09:50.684Z"
+    },
+    {
       "name_ar": "رويال كانين دايجستيف 400 جرام",
       "name_en": "ROYAL CANIN DIGESTIVE 400G",
       "desc_ar": "",
