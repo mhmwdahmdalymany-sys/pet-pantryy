@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "طوق موف",
+      "name_en": "طوق موف",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 20,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "6b7d05af-dbfd-40d5-a2c8-ae4b10719336",
+      "created_at": "2026-12-11T18:55:45.397Z"
+    },
+    {
       "name_ar": "طوق ازرق",
       "name_en": "طوق ازرق",
       "desc_ar": "",
