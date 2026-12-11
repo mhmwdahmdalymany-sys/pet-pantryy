@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "طوق احمر",
+      "name_en": "طوق احمر",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 20,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "f1d16ff5-bc07-4d34-bcdd-502ebb56d3c7",
+      "created_at": "2026-12-11T18:53:09.070Z"
+    },
+    {
       "name_ar": "طوق بني",
       "name_en": "طوق بني",
       "desc_ar": "",
