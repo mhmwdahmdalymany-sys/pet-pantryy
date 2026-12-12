@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيكي كات صابون 5لتر",
+      "name_en": "KIKICAT LITTER SOAP 5L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 135,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "78cdcdbd-a00e-4855-8048-2c6748bc7e62",
+      "created_at": "2026-12-12T19:23:11.838Z"
+    },
+    {
       "name_ar": "كيكي كات ماونتن فريش 10 لتر",
       "name_en": "KIKICAT LITTER MOUNTAIN 10L",
       "desc_ar": "",
