@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "موراندو كانز بيف 405جرام",
+      "name_en": "MORANDO CAN BEEF ADULT 405G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 90,
+      "sale_price": null,
+      "stock": 10,
+      "available": true,
+      "image": "images/products/e3c8471d-fd46-4ca3-ae37-370309d13863.jpg",
+      "id": "c2470086-b410-4b5f-9798-286e82859e3e",
+      "created_at": "2026-12-12T17:22:55.816Z"
+    },
+    {
       "name_ar": "رويال كانين كيتن 400جرام",
       "name_en": "ROYAL CANIN KITTEN 400G",
       "desc_ar": "",
