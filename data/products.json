@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيكي كات صابون 10 لتر",
+      "name_en": "KIKICAT LITTER SOAP 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 265,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "images/products/6bb64557-3a84-4938-9316-2b515fc09a40.jpg",
+      "id": "674bed30-c04c-4286-b773-660a83ba8710",
+      "created_at": "2026-12-12T19:20:28.843Z"
+    },
+    {
       "name_ar": "كيكي كات بيبي باودر 10لتر",
       "name_en": "KIKICAT LITTER BABY POWDER 10L",
       "desc_ar": "",
