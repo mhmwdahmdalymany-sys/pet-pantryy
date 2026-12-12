@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيكي كات لافندر 5لتر",
+      "name_en": "KIKICAT LITTER LAVENDER 5L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 135,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "images/products/0631ec7e-0cbc-4a81-9d82-0002da0242f9.jpg",
+      "id": "fe94db5b-0ee2-467e-a083-2d4721b13e38",
+      "created_at": "2026-12-12T19:25:41.866Z"
+    },
+    {
       "name_ar": "كيكي كات ماونتن فريش 5لتر",
       "name_en": "KIKICAT LITTER MOUNTAIN 5L",
       "desc_ar": "",
