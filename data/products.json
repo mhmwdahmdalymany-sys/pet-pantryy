@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيكي كات بيبي باودر 10لتر",
+      "name_en": "KIKICAT LITTER BABY POWDER 10L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 265,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "images/products/a2ed2c69-11b1-4f9e-9039-ab554383ca4a.jpg",
+      "id": "5bf79a83-cc13-4ee2-9fbe-e63587cd066d",
+      "created_at": "2026-12-12T19:19:01.800Z"
+    },
+    {
       "name_ar": "بيست بت جورميه تونه 100جرام",
       "name_en": "BESTPET GURME TUNA 100G",
       "desc_ar": "",
