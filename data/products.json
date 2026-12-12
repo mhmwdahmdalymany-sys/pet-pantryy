@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "تومي باوتش بيف سترالايزد 85 جرام",
+      "name_en": "TOMI POUCH BEEF STERILISED 85G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 55,
+      "sale_price": null,
+      "stock": 10,
+      "available": true,
+      "image": "images/products/a9eeb1ba-7ab9-4d36-a5ca-d5a064b6ba86.jpg",
+      "id": "e0d42b81-8d9d-4372-822b-e73eaa4c3fcf",
+      "created_at": "2026-12-12T17:24:11.702Z"
+    },
+    {
       "name_ar": "موراندو كانز بيف 405جرام",
       "name_en": "MORANDO CAN BEEF ADULT 405G",
       "desc_ar": "",
