@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيست بت جورميه تونه 100جرام",
+      "name_en": "BESTPET GURME TUNA 100G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 45,
+      "sale_price": null,
+      "stock": 10,
+      "available": true,
+      "image": "images/products/b34b6156-8175-4287-aa87-fa9797515ee2.jpg",
+      "id": "28701306-44c1-4140-88b8-652de832e02d",
+      "created_at": "2026-12-12T19:16:05.169Z"
+    },
+    {
       "name_ar": "تومي باوتش بيف سترالايزد 85 جرام",
       "name_en": "TOMI POUCH BEEF STERILISED 85G",
       "desc_ar": "",
