@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال كانين كيتن 400جرام",
+      "name_en": "ROYAL CANIN KITTEN 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 650,
+      "sale_price": 510,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "cd8212e5-d6ac-407f-903a-7f6511a9417b",
+      "created_at": "2026-12-12T17:19:03.645Z"
+    },
+    {
       "name_ar": "طوق اسود",
       "name_en": "طوق اسود",
       "desc_ar": "",
