@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "سيف لاين سبراي 120 مل",
+      "name_en": "SAFELINE CATS 120ML",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 180,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "e9da35a7-e9a1-48d6-9540-88c00c370a17",
+      "created_at": "2026-12-14T16:27:19.440Z"
+    },
+    {
       "name_ar": "اومني جارد سبراي حشرات 125 مل",
       "name_en": "OMNI GAURD FELEA AND TICK SPRAY 125ML",
       "desc_ar": "",
