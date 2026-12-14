@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "لمامة سيلكون ك",
+      "name_en": "lmama big",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 75,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "445ce743-eb6c-4610-a661-ee061316bcc4",
+      "created_at": "2026-12-14T16:22:04.682Z"
+    },
+    {
       "name_ar": "ديسبنسر اكل ميكي",
       "name_en": "dispenser mickey",
       "desc_ar": "",
