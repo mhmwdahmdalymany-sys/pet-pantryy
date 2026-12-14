@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "ديسبنسر اكل ميكي",
+      "name_en": "dispenser mickey",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 150,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "e51d137b-c18d-47fd-bf43-c6b73edddc98",
+      "created_at": "2026-12-14T16:20:25.945Z"
+    },
+    {
       "name_ar": "ديسبنسر بطبق ستانلس اكل ومياه",
       "name_en": "dispenser",
       "desc_ar": "",
