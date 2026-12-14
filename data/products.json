@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيت خربشة",
+      "name_en": "scratcher house",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 350,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "069ceff7-adf0-44f5-808f-6801db630e4c",
+      "created_at": "2026-12-14T16:25:18.456Z"
+    },
+    {
       "name_ar": "نفق زجزاج",
       "name_en": "tunnel",
       "desc_ar": "",
