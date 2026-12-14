@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بوروبت بت كلاب 3مل",
+      "name_en": "PORO PET DOGS FELEAS AND TICKS 3ML",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 45,
+      "sale_price": null,
+      "stock": 5,
+      "available": true,
+      "image": "",
+      "id": "2fc6c8dd-e42c-4b0c-a15b-8f441e0b3e0b",
+      "created_at": "2026-12-14T16:50:02.496Z"
+    },
+    {
       "name_ar": "فيلكس باوتش ميكس بيف وفراخ 85 جرام",
       "name_en": "FELIX POUCH MIX BEEF AND POULTRY 85G",
       "desc_ar": "",
