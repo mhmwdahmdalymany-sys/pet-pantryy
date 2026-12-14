@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "ديسبنسر بطبق ستانلس اكل ومياه",
+      "name_en": "dispenser",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 150,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "b3eaae33-40b2-46f2-9f61-289a1650ef2f",
+      "created_at": "2026-12-14T16:19:22.618Z"
+    },
+    {
       "name_ar": "قصافه بمبرد ك",
       "name_en": "clipper with nail file",
       "desc_ar": "",
