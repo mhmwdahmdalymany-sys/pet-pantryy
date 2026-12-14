@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "لمامة سيلكون ص",
+      "name_en": "lmama small",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 55,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "8c03815a-a23e-40de-873a-eb1d1bed64ea",
+      "created_at": "2026-12-14T16:22:42.436Z"
+    },
+    {
       "name_ar": "لمامة سيلكون ك",
       "name_en": "lmama big",
       "desc_ar": "",
