@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "هايسنبت تريتس فراخ 5 قطع",
+      "name_en": "HAISENPET 15G TREAT CHICKEN",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "treats",
+      "price": 100,
+      "sale_price": null,
+      "stock": 4,
+      "available": true,
+      "image": "",
+      "id": "521843de-2d06-4904-b7bb-9d406d17fee3",
+      "created_at": "2026-12-14T16:06:22.434Z"
+    },
+    {
       "name_ar": "هايسنبت تريتس سلمون 5 قطع",
       "name_en": "HAISENPET 15G TREAT SALMON",
       "desc_ar": "",
