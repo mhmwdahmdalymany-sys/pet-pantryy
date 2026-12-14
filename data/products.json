@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "تشات تشات سترالايزد تركي 2ك",
+      "name_en": "CHAT CHAT STERILISED TURKEY 2K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 520,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "cb34792e-783e-4022-b4ad-53dc39523f27",
+      "created_at": "2026-12-14T16:40:02.753Z"
+    },
+    {
       "name_ar": "الفا كيتن فراخ 1ك",
       "name_en": "ALPHA CHICKEN KITTEN 1K",
       "desc_ar": "",
