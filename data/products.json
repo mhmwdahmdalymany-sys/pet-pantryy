@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "تشات تشات سترالايزد فراخ",
+      "name_en": "chat chat sterilised chicken 14 k",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 180,
+      "sale_price": null,
+      "stock": 10,
+      "available": true,
+      "image": "",
+      "id": "abc144aa-85ff-47eb-936e-bd3a4b9d156c",
+      "created_at": "2026-12-14T16:42:03.691Z"
+    },
+    {
       "name_ar": "تشات تشات فراخ كيتن",
       "name_en": "CHAT CHAT CHICKEN KITTEN 14K",
       "desc_ar": "",
