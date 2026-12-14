@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فار جرايه",
+      "name_en": "mouse",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "toys",
+      "price": 170,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "75f6e598-0b51-4b42-a301-6c6041ea3694",
+      "created_at": "2026-12-14T16:46:10.833Z"
+    },
+    {
       "name_ar": "كيبي كيتن فراخ وبيض 400جرام",
       "name_en": "KIPPY KITTEN CHICKEN WITH EGGS 400G",
       "desc_ar": "",
