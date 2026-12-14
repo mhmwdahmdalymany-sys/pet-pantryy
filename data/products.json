@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "ليتر بوكس مصفاه",
+      "name_en": "litter box",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 150,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "41cb76d2-8ef7-452a-aee4-6b9844df44a0",
+      "created_at": "2026-12-14T16:13:29.172Z"
+    },
+    {
       "name_ar": "ليتر بوكس عادي صغير",
       "name_en": "litter box",
       "desc_ar": "",
