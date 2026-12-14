@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيبي كان باتيه سلمون 400جرام",
+      "name_en": "KIPPY CAN SALMON PATE 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 110,
+      "sale_price": null,
+      "stock": 17,
+      "available": true,
+      "image": "",
+      "id": "83114692-26af-40b1-aaf3-e11f2756607a",
+      "created_at": "2026-12-14T16:53:34.668Z"
+    },
+    {
       "name_ar": "بروكات كاان باتيه فراخ 400 جرام",
       "name_en": "PROCAT CAN PATE CHICKEN 400G",
       "desc_ar": "",
