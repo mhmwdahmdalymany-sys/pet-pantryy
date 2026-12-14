@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بيتفان رمل بيبي باودر 5لتر",
+      "name_en": "PETFAN LITTER BABY POWDER 5L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 135,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "f656752c-9196-49f6-8b5a-66b42b73eb13",
+      "created_at": "2026-12-14T16:55:04.543Z"
+    },
+    {
       "name_ar": "بيتفان رمل صابون 10لتر",
       "name_en": "PETFAN LITTER SOAP 10L",
       "desc_ar": "",
