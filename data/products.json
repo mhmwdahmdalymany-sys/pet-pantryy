@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بروكات كاان باتيه فراخ 400 جرام",
+      "name_en": "PROCAT CAN PATE CHICKEN 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 105,
+      "sale_price": null,
+      "stock": 12,
+      "available": true,
+      "image": "",
+      "id": "ed59fc6b-aa62-437a-9e05-144f0cad2914",
+      "created_at": "2026-12-14T16:52:44.537Z"
+    },
+    {
       "name_ar": "اومني جارد شامبو فايتال هير 80 مل",
       "name_en": "SHAMPOO OMNI GAURD VITAL HAIR 80ML",
       "desc_ar": "",
