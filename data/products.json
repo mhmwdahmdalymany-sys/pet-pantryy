@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بي تي اي اوميجا 80 مل",
+      "name_en": "PTI OMEGA NUMINRAL 80ML",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 135,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "5c2f7f4e-540d-45b6-aeca-c15b7b8bbc77",
+      "created_at": "2026-12-14T16:28:03.414Z"
+    },
+    {
       "name_ar": "سيف لاين سبراي 120 مل",
       "name_en": "SAFELINE CATS 120ML",
       "desc_ar": "",
