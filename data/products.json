@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "هايسنبت تريتس تونه 5 قطع",
+      "name_en": "HAISENPET 15G TREAT TUNA",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "treats",
+      "price": 100,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "1f4ccba3-083c-4564-8e14-6b793ae5d147",
+      "created_at": "2026-12-14T16:09:22.152Z"
+    },
+    {
       "name_ar": "هايسنبت تريتس فراخ 5 قطع",
       "name_en": "HAISENPET 15G TREAT CHICKEN",
       "desc_ar": "",
