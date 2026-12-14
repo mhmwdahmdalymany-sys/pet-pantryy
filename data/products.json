@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كورة بديل",
+      "name_en": "ball",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 150,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "eca47c47-d420-46ae-be6e-3aeb00793b68",
+      "created_at": "2026-12-14T16:15:37.809Z"
+    },
+    {
       "name_ar": "جوانتي شاور",
       "name_en": "gloves",
       "desc_ar": "",
