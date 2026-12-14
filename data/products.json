@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "وينبي فراخ وجزر 90 جرام",
+      "name_en": "WANPY  CHICKEN AND CARROT 90G TREAT",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "treats",
+      "price": 105,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "1e3011e8-2b97-472f-bf48-2c06b8427a2a",
+      "created_at": "2026-12-14T16:03:29.687Z"
+    },
+    {
       "name_ar": "وينبي تونه وفراخ 90 جرام",
       "name_en": "wanpy tuna and chicken 90 g",
       "desc_ar": "",
