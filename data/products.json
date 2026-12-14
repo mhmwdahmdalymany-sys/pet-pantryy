@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "دريمز تريتس فراخ 60 جرام",
+      "name_en": "DREAMIES TREAT CHICKEN 60G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "treats",
+      "price": 130,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "",
+      "id": "08d7d964-cc89-4e1e-bee1-f1d76f902eaf",
+      "created_at": "2026-12-14T15:59:33.562Z"
+    },
+    {
       "name_ar": "دريمز تريتس سلمون 60 جرام",
       "name_en": "DREAMIES TREAT SALMON 60G",
       "desc_ar": "",
