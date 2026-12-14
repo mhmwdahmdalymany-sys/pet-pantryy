@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيبي كيتن فراخ وبيض 400جرام",
+      "name_en": "KIPPY KITTEN CHICKEN WITH EGGS 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 110,
+      "sale_price": null,
+      "stock": 13,
+      "available": true,
+      "image": "",
+      "id": "21764dce-ce19-4a7c-808c-37005f6c0f7c",
+      "created_at": "2026-12-14T16:45:38.619Z"
+    },
+    {
       "name_ar": "كيبي كان بيف 400جرام",
       "name_en": "KIPPY BEEF WITH SMALL PEAS",
       "desc_ar": "",
