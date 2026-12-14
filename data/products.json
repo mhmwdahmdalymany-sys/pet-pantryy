@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "تشات تشات فراخ كيتن",
+      "name_en": "CHAT CHAT CHICKEN KITTEN 14K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 180,
+      "sale_price": null,
+      "stock": 10,
+      "available": true,
+      "image": "",
+      "id": "e5e7f16a-d116-4390-809d-2aacd85fd751",
+      "created_at": "2026-12-14T16:41:00.116Z"
+    },
+    {
       "name_ar": "تشات تشات سترالايزد تركي 2ك",
       "name_en": "CHAT CHAT STERILISED TURKEY 2K",
       "desc_ar": "",
