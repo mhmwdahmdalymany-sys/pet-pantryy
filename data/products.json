@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كات مون فراخ 400جرام",
+      "name_en": "CATMOON CAN CHICKEN 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 75,
+      "sale_price": null,
+      "stock": 20,
+      "available": true,
+      "image": "",
+      "id": "e75ba533-e532-47e3-9a93-40618a9dd09c",
+      "created_at": "2026-12-14T16:55:58.966Z"
+    },
+    {
       "name_ar": "بيتفان رمل بيبي باودر 5لتر",
       "name_en": "PETFAN LITTER BABY POWDER 5L",
       "desc_ar": "",
