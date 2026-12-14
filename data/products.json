@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بي تي اي اوميجا 200مل",
+      "name_en": "PTI OMEGA NUMINERAL 200ML",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 220,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "6c6c724a-dc2f-4462-bf3b-ec8074814e94",
+      "created_at": "2026-12-14T16:28:57.711Z"
+    },
+    {
       "name_ar": "بي تي اي اوميجا 80 مل",
       "name_en": "PTI OMEGA NUMINRAL 80ML",
       "desc_ar": "",
