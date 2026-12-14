@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "وينبي تريتس بط 90 جرام",
+      "name_en": "WANPY DUCK TREAT 90G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "treats",
+      "price": 105,
+      "sale_price": null,
+      "stock": 5,
+      "available": true,
+      "image": "",
+      "id": "e953cdb8-187e-4a35-a3cb-3569a115734a",
+      "created_at": "2026-12-14T16:00:51.609Z"
+    },
+    {
       "name_ar": "دريمز تريتس فراخ 60 جرام",
       "name_en": "DREAMIES TREAT CHICKEN 60G",
       "desc_ar": "",
