@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اومني جارد شامبو فايتال هير 80 مل",
+      "name_en": "SHAMPOO OMNI GAURD VITAL HAIR 80ML",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 55,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "",
+      "id": "32f6e1f2-ed6c-4d57-9e29-fd9eff012a82",
+      "created_at": "2026-12-14T16:51:50.763Z"
+    },
+    {
       "name_ar": "كات بوم بيبي باودر 5 لتر",
       "name_en": "CATBOOM LITTER BABY POWDER 5L",
       "desc_ar": "",
