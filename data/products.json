@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "ليتر بوكس عادي كبير",
+      "name_en": "litter box",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 205,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "36542e24-e927-4aa8-85f9-80a4584c78d3",
+      "created_at": "2026-12-14T16:12:08.125Z"
+    },
+    {
       "name_ar": "ليتر بوكس دايره كبيرمصفاه",
       "name_en": "litter box",
       "desc_ar": "",
