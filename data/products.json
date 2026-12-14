@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "ليتر بوكس دايره كبيرمصفاه",
+      "name_en": "litter box",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 205,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "ce6b5fe4-ed86-4524-86a5-878b44ae5249",
+      "created_at": "2026-12-14T16:11:09.455Z"
+    },
+    {
       "name_ar": "هايسنبت تريتس تونه 5 قطع",
       "name_en": "HAISENPET 15G TREAT TUNA",
       "desc_ar": "",
