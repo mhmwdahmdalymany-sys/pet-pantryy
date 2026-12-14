@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "جوانتي شاور",
+      "name_en": "gloves",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 95,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "306072d0-e4b2-4c92-b4f3-79fefa499d76",
+      "created_at": "2026-12-14T16:14:22.454Z"
+    },
+    {
       "name_ar": "ليتر بوكس مصفاه",
       "name_en": "litter box",
       "desc_ar": "",
