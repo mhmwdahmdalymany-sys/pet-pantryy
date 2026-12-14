@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كريزي كات تركي 400 جرام",
+      "name_en": "CRAZY CAT TURKEY 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 50,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "20246e78-f9b4-4410-8502-dec26b1106ce",
+      "created_at": "2026-12-14T16:36:42.225Z"
+    },
+    {
       "name_ar": "اومني جارد دراي شامبو 100جرام",
       "name_en": "OMNI GAURD DRY SHAMPO 100G",
       "desc_ar": "",
