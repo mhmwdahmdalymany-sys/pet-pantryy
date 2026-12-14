@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "بروتكت دراي شامبو تفاح 150جرام",
+      "name_en": "PROTECT DRY SHAMPO APPLE 150G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 95,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "fec8374d-3780-4725-96e8-6f4922407be1",
+      "created_at": "2026-12-14T16:30:30.373Z"
+    },
+    {
       "name_ar": "بي تي اي اوميجا 200مل",
       "name_en": "PTI OMEGA NUMINERAL 200ML",
       "desc_ar": "",
