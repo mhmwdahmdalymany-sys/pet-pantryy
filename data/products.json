@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "الفا كيتن فراخ 1ك",
+      "name_en": "ALPHA CHICKEN KITTEN 1K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 175,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "6b12ebf5-80af-41bc-a7c5-ea1344646c06",
+      "created_at": "2026-12-14T16:39:02.357Z"
+    },
+    {
       "name_ar": "الفا فراخ 1 كيلو",
       "name_en": "ALPHA CHICKEN IK",
       "desc_ar": "",
