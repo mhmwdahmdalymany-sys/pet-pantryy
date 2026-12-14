@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كيبي كان بيف 400جرام",
+      "name_en": "KIPPY BEEF WITH SMALL PEAS",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 110,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "022e914b-e246-4451-a990-773570415cc6",
+      "created_at": "2026-12-14T16:44:53.244Z"
+    },
+    {
       "name_ar": "تشات تشات فراخ كيتن 900 جرام",
       "name_en": "CHAT CHAT CHICKEN KITTEN 900G",
       "desc_ar": "",
