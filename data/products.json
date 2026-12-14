@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "دريمز تريتس سلمون 60 جرام",
+      "name_en": "DREAMIES TREAT SALMON 60G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "treats",
+      "price": 130,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "2c16fcff-a3dc-489e-a0dc-e440fecdf06c",
+      "created_at": "2026-12-14T15:57:00.912Z"
+    },
+    {
       "name_ar": "كيكي كات لافندر 5لتر",
       "name_en": "KIKICAT LITTER LAVENDER 5L",
       "desc_ar": "",
