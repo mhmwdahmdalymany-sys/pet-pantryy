@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اومني جارد دراي شامبو 100جرام",
+      "name_en": "OMNI GAURD DRY SHAMPO 100G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 50,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "fda80f27-0522-4385-9370-90f1bfedeb84",
+      "created_at": "2026-12-14T16:34:19.623Z"
+    },
+    {
       "name_ar": "اومني جارد دراي شامبو 200 جرام",
       "name_en": "OMNI DAURD DRY SHAMPO 200G",
       "desc_ar": "",
