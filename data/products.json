@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "الفا فراخ 1 كيلو",
+      "name_en": "ALPHA CHICKEN IK",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 160,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "1a293aaf-6417-434c-8912-b39270c8aa89",
+      "created_at": "2026-12-14T16:38:26.262Z"
+    },
+    {
       "name_ar": "كريزي كات كيتن فراخ 400 جرام",
       "name_en": "CRAZY KITTEN CAN CHICKEN PATE 400G",
       "desc_ar": "",
