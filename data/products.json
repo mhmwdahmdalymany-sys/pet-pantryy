@@ -2,6 +2,20 @@
   "products": [
     {
       "name_ar": "بي تي اي 100 مل",
+      "name_en": "PTI HEPTONE 100ML",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 145,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "0ba9c29b-35b6-48cd-b6a6-e0027bea0cd6",
+      "created_at": "2026-12-14T16:31:35.967Z"
+    },
+    {
+      "name_ar": "بي تي اي 100 مل",
       "name_en": "PTI IMMUNO 100ML",
       "desc_ar": "",
       "desc_en": "",
