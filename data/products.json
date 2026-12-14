@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "قصافه بمبرد ك",
+      "name_en": "clipper with nail file",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 75,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "3743d02b-716f-4865-b510-a0926cff0b55",
+      "created_at": "2026-12-14T16:17:56.747Z"
+    },
+    {
       "name_ar": "كورة بديل",
       "name_en": "ball",
       "desc_ar": "",
