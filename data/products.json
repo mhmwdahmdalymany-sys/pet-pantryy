@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "هايسنبت تريتس سلمون 5 قطع",
+      "name_en": "HAISENPET 15G TREAT SALMON",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "treats",
+      "price": 100,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "7b095002-11ff-451a-90f3-1b0ebd444ecb",
+      "created_at": "2026-12-14T16:05:29.560Z"
+    },
+    {
       "name_ar": "وينبي فراخ وجزر 90 جرام",
       "name_en": "WANPY  CHICKEN AND CARROT 90G TREAT",
       "desc_ar": "",
