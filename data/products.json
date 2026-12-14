@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "تشات تشات فراخ كيتن 900 جرام",
+      "name_en": "CHAT CHAT CHICKEN KITTEN 900G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 250,
+      "sale_price": null,
+      "stock": 3,
+      "available": true,
+      "image": "",
+      "id": "8425f4fb-6415-4bdb-b480-41a44cf4fc10",
+      "created_at": "2026-12-14T16:44:17.294Z"
+    },
+    {
       "name_ar": "تشات تشات ستلرالايزد فراخ وتركي 900جرام",
       "name_en": "CHAT CHAT STERILIZED CHICKEN AND TURKEY 900G",
       "desc_ar": "",
