@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "رويال بت كانز سلمون باتيه 400g",
+      "name_en": "ROYAL PET CAN PATE SALMON 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 98,
+      "sale_price": null,
+      "stock": 4,
+      "available": true,
+      "image": "",
+      "id": "846a9948-c557-4320-a36f-4e8ccf970be5",
+      "created_at": "2026-12-22T13:58:08.521Z"
+    },
+    {
       "name_ar": "رويال بت كانز لحمة باتيه 400g",
       "name_en": "ROYAL PET CAN PATE BEEF 400G",
       "desc_ar": "",
