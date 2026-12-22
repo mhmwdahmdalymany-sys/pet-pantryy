@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "برو بيرفورمانس سترلايزد",
+      "name_en": "PRO PERFORMANCE STERILISED 15K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 275,
+      "sale_price": null,
+      "stock": 5,
+      "available": true,
+      "image": "",
+      "id": "8dd78e50-aa62-473a-beb6-bbef5242a973",
+      "created_at": "2026-12-22T13:35:39.340Z"
+    },
+    {
       "name_ar": "جوزيرا قطط فراخ سايب",
       "name_en": "JOSICAT JOSERA CHICKEN ADULT 18K",
       "desc_ar": "",
