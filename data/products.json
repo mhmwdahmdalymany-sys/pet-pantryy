@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "باوتش ريفليكس بط وارانب 85g",
+      "name_en": "REFLEX DUCK AND RABBIT 85G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 37,
+      "sale_price": null,
+      "stock": 22,
+      "available": true,
+      "image": "",
+      "id": "f2f59ed2-8774-4ff6-9497-c23cc82b6c95",
+      "created_at": "2026-12-22T11:55:51.878Z"
+    },
+    {
       "name_ar": "كات مون سلمون كان 400 جرام",
       "name_en": "CATMOON CAN SALMON 400G",
       "desc_ar": "",
