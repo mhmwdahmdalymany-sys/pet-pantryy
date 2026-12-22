@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فرشة بزرار نابيل",
+      "name_en": "فرشة بزرار نابيل",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 110,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "49824061-405c-46a0-990c-cdcc20ba44c5",
+      "created_at": "2026-12-22T15:37:23.613Z"
+    },
+    {
       "name_ar": "قصافة ص",
       "name_en": "قصافة ص",
       "desc_ar": "",
