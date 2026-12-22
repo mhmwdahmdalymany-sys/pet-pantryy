@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "ميتو فراخ سايب",
+      "name_en": "MITO CHICKEN ADULT 15K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 260,
+      "sale_price": null,
+      "stock": 14,
+      "available": true,
+      "image": "",
+      "id": "5a09f2d1-0e40-4ac9-8252-5b2a5bbe9b4d",
+      "created_at": "2026-12-22T13:36:50.593Z"
+    },
+    {
       "name_ar": "برو بيرفورمانس سترلايزد",
       "name_en": "PRO PERFORMANCE STERILISED 15K",
       "desc_ar": "",
