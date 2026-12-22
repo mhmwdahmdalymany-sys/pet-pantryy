@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "دودزي كلاسيك فراخ سايب",
+      "name_en": "DOODZY CLASSIC CHICKEN 20K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 65,
+      "sale_price": null,
+      "stock": 19,
+      "available": true,
+      "image": "",
+      "id": "6906f8a1-1cd7-4291-8698-6f3f2ea13ed4",
+      "created_at": "2026-12-22T13:41:17.828Z"
+    },
+    {
       "name_ar": "دودزي بريميم سايب",
       "name_en": "DOODZY PREMIUM 15K",
       "desc_ar": "",
