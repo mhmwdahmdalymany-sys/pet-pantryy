@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "اومني جارد كانز تونة 400g",
+      "name_en": "OMNI GAURD CAN TUNA ADULT 400G",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "wet",
+      "price": 45,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "98ea69a5-a9a5-4e74-b0db-09d80bf05cee",
+      "created_at": "2026-12-22T13:25:51.251Z"
+    },
+    {
       "name_ar": "اومني جارد كانز بط 400g",
       "name_en": "OMNI GAURD CAN DUCK ADULT 400G",
       "desc_ar": "",
