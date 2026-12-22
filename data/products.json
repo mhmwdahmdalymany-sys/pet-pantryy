@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "قصافة ص",
+      "name_en": "قصافة ص",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 65,
+      "sale_price": null,
+      "stock": 0,
+      "available": true,
+      "image": "",
+      "id": "75d91ec6-a9d4-49aa-8b6b-9e3489621a77",
+      "created_at": "2026-12-22T15:36:48.795Z"
+    },
+    {
       "name_ar": "كوره عنكبوت ص",
       "name_en": "كوره عنكبوت ص",
       "desc_ar": "",
