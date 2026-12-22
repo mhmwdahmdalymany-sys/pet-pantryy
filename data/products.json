@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فرشه بطة بزرار بيج",
+      "name_en": "فرشه بطة بزرار بيج",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "accessories",
+      "price": 75,
+      "sale_price": null,
+      "stock": 1,
+      "available": true,
+      "image": "",
+      "id": "67b8133a-a79b-41f2-a851-961526768af3",
+      "created_at": "2026-12-22T15:32:56.828Z"
+    },
+    {
       "name_ar": "فرشة بطه بزرار اصفر",
       "name_en": "فرشة بطه بزرار اصفر",
       "desc_ar": "",
