@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كورة عنكبوت ك",
+      "name_en": "كورة عنكبوت ك",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "toys",
+      "price": 50,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "ea08755a-73da-43ad-9e7e-37a926a07249",
+      "created_at": "2026-12-22T15:35:18.936Z"
+    },
+    {
       "name_ar": "طوق ليزر لبني",
       "name_en": "طوق ليزر لبني",
       "desc_ar": "",
