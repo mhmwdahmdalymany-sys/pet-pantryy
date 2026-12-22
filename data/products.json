@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "كات مون رملة برتقال 20l",
+      "name_en": "CATMOON LITTER ORANGE 20L",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "litter",
+      "price": 475,
+      "sale_price": null,
+      "stock": 2,
+      "available": true,
+      "image": "",
+      "id": "3205b9c3-7536-42d5-904a-f3f0892213e0",
+      "created_at": "2026-12-22T13:29:30.120Z"
+    },
+    {
       "name_ar": "فريسكاس فراخ",
       "name_en": "FRISKIES CHICKEN ADULT 7.5K",
       "desc_ar": "",
