@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "name_ar": "فريسكاس فراخ",
+      "name_en": "FRISKIES CHICKEN ADULT 7.5K",
+      "desc_ar": "",
+      "desc_en": "",
+      "category": "dry",
+      "price": 225,
+      "sale_price": null,
+      "stock": 11,
+      "available": true,
+      "image": "",
+      "id": "d94a68bb-8649-4ce5-9b76-5ea6e0f60d56",
+      "created_at": "2026-12-22T13:28:11.051Z"
+    },
+    {
       "name_ar": "اومني جارد كانز بيف 400g",
       "name_en": "OMNI GAURD CAN BEEF ADULT 400G",
       "desc_ar": "",
